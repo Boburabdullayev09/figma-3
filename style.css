@@ -1,0 +1,150 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Helvetica", sans-serif;
+    background: #FEFBF1;
+    color: #703412;
+}
+
+.top-nav nav {
+    text-align: center;
+    padding: 20px 0;
+    font-size: 14px;
+}
+
+.top-nav nav a {
+    margin: 0 20px;
+    text-decoration: none;
+    color: #703412;
+}
+
+.hero {
+    width: 80%;
+    margin: 0 auto;
+    padding: 40px 0;
+}
+
+.breadcrumb {
+    color: #703412;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    font-weight: bold;
+    color: #703412;
+}
+
+.intro-text {
+    width: 80%;
+    margin: 0 auto;
+    margin-bottom: 30px;
+    font-size: 16px;
+}
+
+.grid {
+    width: 80%;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    padding-bottom: 60px;
+}
+
+.card {
+    background: #FEFBF1;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.card h4 {
+    margin: 15px;
+    font-size: 18px;
+}
+
+.card .category {
+    margin: 0 15px 15px 15px;
+    font-size: 12px;
+    color: #FEFBF1;
+}
+
+.special {
+    background: #FEFBF1;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.special h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.footer {
+    width: 2000px;
+    height: 644px;
+    top: 2574px;
+    opacity: 1;
+    background: #084935;
+
+}
+
+.footer p {
+    width: 69;
+    height: 18;
+    top: 2694px;
+    padding-left: 650px;
+    opacity: 1;
+    color: #FEFBF1;
+}
+
+h1 {
+    width: 494;
+    height: 39;
+    top: 2774px;
+    left: 72px;
+    opacity: 1;
+    color: #FFFFFF;
+}
+
+.footer {
+    background-color: #0b4f3c;
+    padding: 40px 60px;
+    font-family: Arial, sans-serif;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.footer-column {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 150px;
+}
+
+.footer-column a,
+.footer-column p {
+    color: #ffffff;
+    font-size: 14px;
+    text-decoration: none;
+    margin: 0;
+}
+
+.footer-column a:hover {
+    text-decoration: underline;
+}
+
+.footer-address {
+    text-align: right;
+}
